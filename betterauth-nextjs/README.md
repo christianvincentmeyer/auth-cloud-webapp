@@ -2,6 +2,8 @@
 
 A [Webflow Cloud](https://webflow.com/cloud) example app to showcase user authentication functionality. Built with Next.js, this app integrates Webflow components via [**DevLink**](https://developers.webflow.com/webflow-cloud/devlink) and uses [**Better Auth**](https://better-auth.com/) for secure user authentication with database persistence.
 
+[![Deploy to Webflow](https://webflow.com/img/deploy-dark.svg)](https://webflow.com/dashboard/cloud/deploy?repo=https://github.com/Webflow-Examples/auth-cloud-webapp/tree/main/betterauth-nextjs)
+
 ## ✨ Features
 
 - **User Authentication**: Complete sign-up and login functionality with secure session management
