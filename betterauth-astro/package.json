@@ -20,7 +20,7 @@
     "astro": "^5.7.0",
     "better-auth": "^1.2.12",
     "dotenv": "^17.1.0",
-    "drizzle-orm": "^0.44.2",
+    "drizzle-orm": "^0.44.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
